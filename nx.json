@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "defaultBase": "main",
-  "nxCloudId": "6b1959b39e94b33422f2bc5f",
+  "nxCloudId": "6b195a0c1928cccb146c5c58",
   "useInferencePlugins": false,
   "parallel": 5,
   "namedInputs": {
